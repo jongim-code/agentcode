@@ -1,0 +1,11 @@
+.tools/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+*.sqlite3
+*.db
+settings.local.json
